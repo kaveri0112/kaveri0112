@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-label="Used car price model R-squared">
+<rect width="560" height="250" rx="16" fill="#111A2E" stroke="#1E2A44"/>
+<text x="24" y="38" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#E2E8F0">Used Car Price Prediction: R²</text>
+<line x1="60" y1="200" x2="520" y2="200" stroke="#1E2A44"/>
+<rect x="110" y="62" width="110" height="138" rx="8" fill="#38BDF8"/>
+<rect x="330" y="61" width="110" height="139" rx="8" fill="#22C55E"/>
+<text x="165" y="52" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#E2E8F0">83%</text>
+<text x="385" y="51" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#E2E8F0">84%</text>
+<text x="165" y="222" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Linear Regression</text>
+<text x="385" y="222" text-anchor="middle" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#94A3B8">Lasso Regression</text>
+</svg>
